@@ -249,9 +249,8 @@ int main(int argc, char *argv[]) {
   ClienteApp app = {0};
 
   app.janela = gtk_window_new(GTK_WINDOW_TOPLEVEL);
-  gtk_window_set_title(
-      GTK_WINDOW(app.janela),
-      "Cliente Multimidia de Monitoramento (Receptor MPEG-TS/UDP)");
+  gtk_window_set_title(GTK_WINDOW(app.janela),
+                       "Cliente Monitoramento (Receptor MPEG-TS/UDP)");
   gtk_window_set_default_size(GTK_WINDOW(app.janela), 420, 180);
   gtk_container_set_border_width(GTK_CONTAINER(app.janela), 14);
 
