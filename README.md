@@ -4,7 +4,7 @@
 **Objetivo:** Transmitir e receber mídia em tempo real entre dois computadores na mesma rede local (Wi-Fi ou Ethernet direta).
 
 - **Parte 1 (validação de rede):** vídeo de teste encapsulado em **MPEG-TS sobre UDP** (`x264enc ! h264parse ! mpegtsmux ! udpsink`) reproduzido no VLC.
-- **Parte 2 (aplicação C):** evolução de [transmissor.c](transmissor.c) e [receptor.c](receptor.c) mantendo **RTP/UDP** (áudio L16 48 kHz mono, `pt=96`, 10 ms/pacote), sem IP fixo no código e com latência ajustável no `rtpjitterbuffer`.
+- **Parte 2 (aplicação C):** evolução de [transmissor.c](servidor.c) e [receptor.c](cliente.c) mantendo **RTP/UDP** (áudio L16 48 kHz mono, `pt=96`, 10 ms/pacote), sem IP fixo no código e com latência ajustável no `rtpjitterbuffer`.
 
 > Atenção: o fluxo MPEG-TS/UDP da Parte 1 serve apenas para validar a rede com o VLC e **não** é compatível com o receptor RTP/UDP em C da Parte 2.
 
